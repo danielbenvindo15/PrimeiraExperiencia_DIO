@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://ep4ofy3dc37o"]
+
+[ext_resource type="PackedScene" uid="uid://6b7jkalb3da2" path="res://objects/regular_box.tscn" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://bh3u00om67ogw" path="res://scripts/game_manager.gd" id="1_tlwt5"]
+[ext_resource type="PackedScene" uid="uid://bh7hkjwgf1b71" path="res://objects/bouncy_box.tscn" id="2_fj7yv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f3sb7"]
+size = Vector2(1203, 55)
+
+[node name="World" type="Node2D" unique_id=1669905135]
+
+[node name="GameManager" type="Node" parent="." unique_id=103646298]
+script = ExtResource("1_tlwt5")
+object_templates = Array[PackedScene]([ExtResource("1_f3sb7"), ExtResource("2_fj7yv")])
+
+[node name="Background" type="ColorRect" parent="." unique_id=847437355]
+visible = false
+offset_left = -19.0
+offset_top = -21.0
+offset_right = 1172.0
+offset_bottom = 657.0
+color = Color(0.47843137, 0.69803923, 1, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1902984875]
+position = Vector2(576, 633)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1141955880]
+shape = SubResource("RectangleShape2D_f3sb7")
+
+[node name="Floor" type="ColorRect" parent="StaticBody2D/CollisionShape2D" unique_id=471460520]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -601.5
+offset_top = -27.5
+offset_right = 601.5
+offset_bottom = 27.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Regular Box" parent="." unique_id=1293546147 instance=ExtResource("1_f3sb7")]
+position = Vector2(280, 215)
+
+[node name="Regular Box2" parent="." unique_id=1333856335 instance=ExtResource("1_f3sb7")]
+position = Vector2(617, 139)
+
+[node name="Regular Box3" parent="." unique_id=1983973843 instance=ExtResource("1_f3sb7")]
+position = Vector2(513, 322)
+
+[node name="Regular Box4" parent="." unique_id=1426479878 instance=ExtResource("1_f3sb7")]
+position = Vector2(814, 241)
+
+[node name="Regular Box5" parent="." unique_id=1138705715 instance=ExtResource("2_fj7yv")]
+position = Vector2(384, 93)
+
+[node name="Regular Box6" parent="." unique_id=210061641 instance=ExtResource("2_fj7yv")]
+position = Vector2(773, 150)
+
+[node name="Regular Box7" parent="." unique_id=893297957 instance=ExtResource("2_fj7yv")]
+position = Vector2(484, 211)

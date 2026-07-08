@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bh7hkjwgf1b71"]
+
+[ext_resource type="PackedScene" uid="uid://6b7jkalb3da2" path="res://objects/regular_box.tscn" id="1_mbng7"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_mbng7"]
+bounce = 0.64
+
+[node name="Regular Box" unique_id=1293546147 instance=ExtResource("1_mbng7")]
+physics_material_override = SubResource("PhysicsMaterial_mbng7")
+
+[node name="ColorRect" parent="CollisionShape2D" parent_id_path=PackedInt32Array(353778500) index="0" unique_id=1408322251]
+color = Color(1, 0.8, 0.5137255, 1)
